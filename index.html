@@ -226,9 +226,9 @@ dialog[data-mode="contact"],dialog[data-mode="join"]{width:min(740px,94vw)}
 <main>
   <aside class="trial" aria-label="January 2027 trial">
     <div class="wrap">
-      <div class="row"><svg aria-hidden="true"><use href="#calendar"/></svg><strong>January trial week</strong></div>
-      <p>Try the gym, cycling and studio classes for seven full days.</p>
-      <button class="textlink" data-contact="january">Ask about the trial</button>
+      <div class="row"><svg aria-hidden="true"><use href="#calendar"/></svg><strong>Free trial week in January</strong></div>
+      <p>Try the gym, cycling and studio classes free for seven full days. Start any time in January.</p>
+      <button class="textlink" data-contact="january">Start my free week</button>
     </div>
   </aside>
   <section class="wrap split section classes" id="classes">
@@ -242,7 +242,7 @@ dialog[data-mode="contact"],dialog[data-mode="join"]{width:min(740px,94vw)}
     <div>
       <details name="class" open><summary><svg aria-hidden="true"><use href="#cycle"/></svg>B2 Cycle</summary><p>Join us for a Classic Ride or pick up the pace in Power 45. You set the resistance on your bike, so you can ride with the group at your own pace.<br><button class="textlink" data-contact="cycle">Try your first ride</button></p></details>
       <details name="class"><summary><svg aria-hidden="true"><use href="#lift"/></svg>TRX, weights &amp; barre</summary><p>Use straps and weights in a TRX class, or work through small, controlled movements at the barre. Both give you a guided strength workout.<br><button class="textlink" data-contact="strength">Try a strength class</button></p></details>
-      <details name="class"><summary><svg aria-hidden="true"><use href="#calm"/></svg>Yoga, Pilates &amp; mobility</summary><p>Choose mat Pilates for core work, yoga or stretch for flexibility, or tai chi for slow, deliberate movement and balance.<br><button class="textlink" data-contact="movement">Find a first class</button></p></details>
+      <details name="class"><summary><svg aria-hidden="true"><use href="#calm"/></svg>Yoga, Pilates &amp; mobility</summary><p>Choose mat Pilates for core work, or yoga and stretch for flexibility and balance.<br><button class="textlink" data-contact="movement">Find a first class</button></p></details>
       <details name="class"><summary><svg aria-hidden="true"><use href="#sun"/></svg>5 AM boot camp</summary><p>Danny’s group trains from 5 to 6 am. Ask us which mornings have room and how to sign up for boot camp separately.<br><button class="textlink" data-contact="camp">Ask about boot camp</button></p></details>
     </div>
   </section>
@@ -291,7 +291,7 @@ dialog[data-mode="contact"],dialog[data-mode="join"]{width:min(740px,94vw)}
       <details><summary>Can I try B2 before I join?</summary><p>Yes. Pick a free first class or a free gym visit. Let us know which you prefer and we’ll arrange a time.<br><button class="textlink" data-contact="free">Plan a free visit</button></p></details>
       <details><summary>When is the gym quieter?</summary><p>Our busiest stretch is 4:30 to 6:30 pm. We also get a morning rush for boot camp from 5 to 6 am and classes from 8 to 10 am. Late morning or early afternoon is a good time to try if you like a quieter floor.</p></details>
       <details><summary>How do I get started as a member?</summary><p>You can join the gym online through GymMaster. If you want classes too, ask us for the right membership link. Once you’ve joined, use the GymMaster Member app or the member login above. Contact us before your first visit for help with access.</p></details>
-      <details><summary>Do you have a sauna or red light therapy?</summary><p>We offer both. Red light therapy is $20 for a 30-minute drop-in or $70 for eight sessions. Contact us to arrange your first session or ask about the sauna.<br><button class="textlink" data-contact="sauna">Ask about a session</button></p></details>
+      <details><summary>Do you have a red light sauna?</summary><p>Yes. The red light sauna is $20 for a 30-minute drop-in or $70 for eight sessions. Contact us to book your first session.<br><button class="textlink" data-contact="sauna">Ask about a session</button></p></details>
       <details><summary>Can I bring a friend to class?</summary><p>Yes. If your friend joins, you can earn a free month of membership. Check with us about the details before bringing a guest.</p></details>
     </div>
   </section>
@@ -334,14 +334,14 @@ const contacts={
   movement:['Find a first class','Let us know which class interests you and what time works for you.'],
   camp:['Morning boot camp','Ask about days, pricing and availability for Danny’s early group.'],
   coach:['Talk to a trainer','Tell us what you’d like to work on and when you prefer to train.'],
-  january:['January trial week','Mention the January trial in your inquiry. Ask about dates, cost and how to get started.'],
+  january:['Free January trial week','Tell us when you’d like to start your free seven days. Any time in January works.'],
   cycleplan:['Gym + Cycle','Ask for the signup link for unlimited cycling and gym access.'],
   studioplan:['Gym + Studio','Ask for the signup link for unlimited studio classes and gym access.'],
   both:['Gym + both studios','Ask for the signup link for cycling, studio classes and gym access.'],
   plans:['Membership options','Tell us which plan, pass or discount you’d like to know about.'],
   question:['Ask B2','What would you like to know before coming in?'],
   free:['Free gym visit','Ask for a free first visit and include a day and time that work for you.'],
-  sauna:['Sauna & red light therapy','Tell us which session you’d like to arrange and your preferred time.']
+  sauna:['Red light sauna','Tell us when you’d like to book a session.']
 };
 $('#floorPortrait').src=$('#floor').src;
 const hero=$('.hero');
@@ -374,10 +374,10 @@ function showPortal(button){
   const sms={
     visit:'Could we set up a time for a tour?',class:'Can I try a free class?',cycle:'I’d love to try a cycling class. When can I come in?',
     strength:'Could I try a TRX or barre class?',movement:'Could you help me choose a first studio class?',camp:'Do you have spots in the 5 am boot camp?',
-    coach:'Could you help me find a personal trainer?',january:'What are the dates and cost for January’s seven-day trial?',
+    coach:'Could you help me find a personal trainer?',january:'I’d like to start the free seven-day trial in January.',
     cycleplan:'Could you send me the signup link for gym access and unlimited cycling?',studioplan:'Could you send me the signup link for gym access and unlimited studio classes?',
     both:'Could you send me the signup link for gym access with both cycling and studio classes?',plans:'Could you help me pick a membership or class pack?',
-    question:'I have a question about the gym.',free:'Can I schedule a free gym visit?',sauna:'Could you tell me how to book a sauna or red light session?',
+    question:'I have a question about the gym.',free:'Can I schedule a free gym visit?',sauna:'Could you tell me how to book a red light sauna session?',
     calendar:'Could you help me book a class?',join:'Could you help me join the gym?'
   };
   $('#sms').href='sms:+18052335608?body='+encodeURIComponent('Hi B2! '+sms[subject]);
