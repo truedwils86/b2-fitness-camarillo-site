@@ -169,7 +169,7 @@ dialog[data-mode="contact"],dialog[data-mode="join"]{width:min(740px,94vw)}
   .nav{display:none;position:absolute;left:0;right:0;top:100%;padding:14px 24px 20px;background:#181617;border-radius:0 0 10px 10px;box-shadow:0 12px 24px #0004}
   .nav.open{display:grid;gap:0}.nav a{justify-content:flex-start;border-bottom:1px solid #fff2;font-size:1.08rem}
   .nav a:last-child{border:none}.hero:after{background:linear-gradient(90deg,#100f0f 0%,#100f0fdd 30%,#100f0f55 73%,#100f0f33),linear-gradient(0deg,#111b,transparent 45%,#1118)}
-  .scene{width:82%}.trial .wrap{gap:14px}.trial p{font-size:1rem}.prices{grid-template-columns:1fr}.plan{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:18px 25px}.price,.plan p,.plan .switch,.plan .btn{margin:0}.price{justify-self:end}.plan .btn,.plan .switch{grid-column:2}.plan .switch{grid-row:2}.focus p{grid-row:2/4}.story article{padding-block:56px}.story img{max-height:100%}.story h2{font-size:2.85rem}
+  .scene{width:82%}.trial .wrap{gap:14px}.trial p{font-size:1rem}.prices{grid-template-columns:1fr}.plan{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:18px 25px}.price,.plan p,.plan .switch,.plan .btn{margin:0}.price{justify-self:end}.plan .btn,.plan .switch{grid-column:2}.plan .switch{grid-row:2}.story article{padding-block:56px}.story img{max-height:100%}.story h2{font-size:2.85rem}
 }
 @media(max-width:720px){
   :root{--width:89%}body{font-size:1rem}.hero{min-height:clamp(650px,85svh,820px)}.scene{width:100%;height:73%;object-position:center 42%}
@@ -274,27 +274,27 @@ dialog[data-mode="contact"],dialog[data-mode="join"]{width:min(740px,94vw)}
   <section class="wrap section plans" id="memberships">
     <div class="between">
       <div><div class="eyebrow">Memberships</div><h2>Choose your plan.</h2></div>
-      <p class="lead">Every monthly plan below includes 24/7 gym access. Add cycling, studio classes or both.</p>
+      <p class="lead">Every plan below includes 24/7 gym access. B2 Premium adds unlimited cycling and studio classes.</p>
     </div>
     <div class="prices">
       <article class="plan">
-        <h3>Gym only</h3><div class="price">$49.99 <small>/ month</small></div>
-        <p>Come in whenever it works for you. Use the machines, free weights and functional training equipment.</p>
+        <h3>Gym only</h3><div class="price">$54.99 <small>/ month</small></div>
+        <p>Month to month. Come in whenever it works for you and use the machines, free weights and functional training equipment.</p>
         <button class="btn dark" data-gm="join">Join the gym online</button>
       </article>
       <article class="plan focus">
-        <h3>Gym + one studio</h3><div class="price">$149.99 <small>/ month</small></div>
-        <p id="choice" aria-live="polite">Unlimited B2 Cycle classes plus the gym. Choose this if you come for the rides.</p>
-        <div class="switch" role="group" aria-label="Choose a class membership"><button aria-pressed="true">Cycle</button><button aria-pressed="false">Studio</button></div>
-        <button class="btn light" id="choiceButton" data-contact="cycleplan">Ask about Cycle</button>
+        <h3>B2 Premium</h3><div class="price">$179.99 <small>/ month</small></div>
+        <p>Unlimited cycling and studio classes plus the gym. Boot camp, small group training and personal training are separate.</p>
+        <button class="btn light" data-gm="premium">Join B2 Premium</button>
       </article>
       <article class="plan">
-        <h3>Gym + both studios</h3><div class="price">$199.99 <small>/ month</small></div>
-        <p>Unlimited cycling and studio classes. Ride one day, take Pilates the next and lift whenever you like.</p>
-        <button class="btn dark" data-contact="both">Ask about both studios</button>
+        <h3>Gym only, annual</h3><div class="price">$39.99 <small>/ month</small></div>
+        <p>The same 24/7 gym access on an annual contract, with a $25 signup fee.</p>
+        <button class="btn dark" data-gm="annual">Join on the annual plan</button>
       </article>
     </div>
-    <p class="notes">Prefer to pay by the class? A 10-class pack is $150. Ask about eligible classes, boot camp pricing and our military discount. <button class="textlink" data-contact="plans">Ask about options</button></p>
+    <p class="notes">Just want a class? A single cycle or studio class is $20. B2 Cycle bundles are 4 classes for $55 or 8 for $110. Gym passes are $20 for one visit, $35 for a week or $45 for two weeks. <button class="textlink" data-gm="passes">See passes and bundles</button></p>
+    <p class="notes">Ask us about boot camp pricing and our military discount. <button class="textlink" data-contact="plans">Ask about options</button></p>
   </section>
   <section class="wrap section split faq" id="faq">
     <div><div class="eyebrow">Before you come in</div><h2>Good to know.</h2>
@@ -303,8 +303,8 @@ dialog[data-mode="contact"],dialog[data-mode="join"]{width:min(740px,94vw)}
       <details open><summary>Do I need an appointment?</summary><p>Members can use the gym 24/7. If you’d like a tour or help joining in person, make an appointment first. For a class, reserve your spot ahead of time.</p></details>
       <details><summary>Can I try B2 before I join?</summary><p>Yes. Pick a free first class or a free gym visit. Let us know which you prefer and we’ll arrange a time.<br><button class="textlink" data-contact="free">Plan a free visit</button></p></details>
       <details><summary>When is the gym quieter?</summary><p>Our busiest stretch is 4:30 to 6:30 pm. We also get a morning rush for boot camp from 5 to 6 am and classes from 8 to 10 am. Late morning or early afternoon is a good time to try if you like a quieter floor.</p></details>
-      <details><summary>How do I get started as a member?</summary><p>You can join the gym online through GymMaster. If you want classes too, ask us for the right membership link. Once you’ve joined, use the GymMaster Member app or the member login above. Contact us before your first visit for help with access.</p></details>
-      <details><summary>Do you have a red light sauna?</summary><p>Yes. The red light sauna is $20 for a 30-minute drop-in or $70 for eight sessions. Contact us to book your first session.<br><button class="textlink" data-contact="sauna">Ask about a session</button></p></details>
+      <details><summary>How do I get started as a member?</summary><p>You can join the gym online through GymMaster. If you want classes too, choose B2 Premium. Once you’ve joined, use the GymMaster Member app or the member login above. Contact us before your first visit for help with access.</p></details>
+      <details><summary>Do you have a red light sauna?</summary><p>Yes. The red light sauna is $20 for a 30-minute drop-in, $75 for four sessions or $175 for ten. Contact us to book your first session.<br><button class="textlink" data-contact="sauna">Ask about a session</button></p></details>
       <details><summary>Can I bring a friend to class?</summary><p>Yes. If your friend joins, you can earn a free month of membership. Check with us about the details before bringing a guest.</p></details>
     </div>
   </section>
@@ -336,7 +336,10 @@ const $=s=>document.querySelector(s);
 const portal='https://b2fitnesscamarillo.gymmasteronline.com/portal/';
 const pages={
   calendar:['Class schedule','Choose a class in GymMaster for availability and booking. First visit? Ask B2 about your free class.','classcalendar?logo=0'],
-  join:['Gym only · $49.99/month','This is B2’s live GymMaster signup. Continue only if you’re ready to join.','membership/728066475c78737d94e2352521500ca7'],
+  join:['Gym only · $54.99/month','This is B2’s live GymMaster signup. Continue only if you’re ready to join.','membership/728066475c78737d94e2352521500ca7'],
+  premium:['B2 Premium · $179.99/month','In the GymMaster list below, choose B2 Premium Membership under Classes.','signup'],
+  annual:['Gym only, annual · $39.99/month','In the GymMaster list below, choose the Annual Contract membership. It has a $25 signup fee.','signup'],
+  passes:['Passes and class bundles','Choose a gym pass, cycle bundle or single class from the GymMaster list below.','signup'],
   contact:['Contact B2','Include your preferred day and time. B2 will confirm your visit.','enquiry?logo=0']
 };
 const contacts={
@@ -348,9 +351,6 @@ const contacts={
   camp:['Morning boot camp','Ask about days, pricing and availability for Danny’s early group.'],
   coach:['Talk to a trainer','Tell us what you’d like to work on and when you prefer to train.'],
   january:['Free January trial week','Tell us when you’d like to start your free seven days. Any time in January works.'],
-  cycleplan:['Gym + Cycle','Ask for the signup link for unlimited cycling and gym access.'],
-  studioplan:['Gym + Studio','Ask for the signup link for unlimited studio classes and gym access.'],
-  both:['Gym + both studios','Ask for the signup link for cycling, studio classes and gym access.'],
   plans:['Membership options','Tell us which plan, pass or discount you’d like to know about.'],
   question:['Ask B2','What would you like to know before coming in?'],
   free:['Free gym visit','Ask for a free first visit and include a day and time that work for you.'],
@@ -369,13 +369,6 @@ function menu(open){$('#nav').classList.toggle('open',open);$('.menu').setAttrib
 $('.menu').onclick=()=>menu(!$('#nav').classList.contains('open'));
 document.addEventListener('click',e=>{if(!e.target.closest('.menu')) menu(false)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape' && $('#nav').classList.contains('open')){menu(false);$('.menu').focus()}});
-const choices=document.querySelectorAll('.switch button');
-choices.forEach((b,i)=>b.onclick=()=>{
-  choices.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
-  $('#choice').textContent=i?'Unlimited studio classes plus the gym. Choose this for barre, Pilates, yoga and more.':'Unlimited B2 Cycle classes plus the gym. Choose this if you come for the rides.';
-  $('#choiceButton').textContent='Ask about '+b.textContent;
-  $('#choiceButton').dataset.contact=i?'studioplan':'cycleplan';
-});
 const modal=$('dialog'),frame=$('iframe');
 function showPortal(button){
   const mode=button.dataset.gm||'contact',info=pages[mode];
@@ -390,8 +383,7 @@ function showPortal(button){
     visit:'Could we set up a time for a tour?',class:'Can I try a free class?',cycle:'I’d love to try a cycling class. When can I come in?',
     strength:'Could I try a TRX or barre class?',movement:'Could you help me choose a first studio class?',camp:'Do you have spots in the 5 am boot camp?',
     coach:'Could you help me find a personal trainer?',january:'I’d like to start the free seven-day trial in January.',
-    cycleplan:'Could you send me the signup link for gym access and unlimited cycling?',studioplan:'Could you send me the signup link for gym access and unlimited studio classes?',
-    both:'Could you send me the signup link for gym access with both cycling and studio classes?',plans:'Could you help me pick a membership or class pack?',
+    premium:'Could you help me join B2 Premium?',annual:'Could you help me join on the annual gym plan?',passes:'Could you help me pick a gym pass or class bundle?',plans:'Could you help me pick a membership or class bundle?',
     question:'I have a question about the gym.',free:'Can I schedule a free gym visit?',sauna:'Could you tell me how to book a red light sauna session?',
     calendar:'Could you help me book a class?',join:'Could you help me join the gym?'
   };
