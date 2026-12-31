@@ -1,3 +1,22 @@
+function mobileView() {
+  return matchMedia('(max-width:720px), (max-width:1024px) and (max-height:540px)').matches ||
+    navigator.userAgentData?.mobile ||
+    /Android|iPhone|iPod|iPad|Mobile/i.test(navigator.userAgent) ||
+    (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+}
+function selectPhoneFilms() {
+  // Choose once. Rotating a playing video must not restart it or fetch a second file.
+  if (!mobileView()) return;
+  for (const video of document.querySelectorAll('video')) {
+    for (const attr of ['src', 'data-file']) {
+      const file = video.getAttribute(attr);
+      if (file && /\/(B2-Floor-Web|gym-tour)\.mp4$/.test(file)) {
+        video.setAttribute(attr, file.replace(/\.mp4$/, '-phone.mp4'));
+      }
+    }
+  }
+}
+selectPhoneFilms();
 const $=s=>document.querySelector(s);
 const portal='https://b2fitnesscamarillo.gymmasteronline.com/portal/';
 const pages={
@@ -45,6 +64,10 @@ function showPortal(button){
   const mode=button.dataset.gm||'contact',info=pages[mode];
   const [title,note]=contacts[button.dataset.contact]||info;
   const url=portal+info[2];
+  if (mobileView()) {
+    window.location.assign(url);
+    return;
+  }
   modal.dataset.mode=mode;
   $('#dialogTitle').textContent=title;
   $('#dialogIntro').textContent=note+(mode==='contact'?' Please mention “'+title+'” in the Inquiry box.':'');
@@ -60,12 +83,13 @@ function showPortal(button){
     calendar:'Could you help me book a class?',join:'Could you help me join the gym?'
   };
   $('#sms').href='sms:+18052335608?body='+encodeURIComponent('Hi B2! '+sms[subject]);
+  if(mode==='contact'){const smsButton=modal.querySelector('#quickText'); if(smsButton)smsButton.href=$('#sms').href}
   frame.title=title+' | B2 Fitness Camarillo on GymMaster';
   frame.src=url;
   modal.showModal();
 }
 document.querySelectorAll('[data-gm],[data-contact]').forEach(button=>{
-  button.setAttribute('aria-haspopup','dialog');
+  if (!mobileView() || (button.dataset.contact === 'cycle' && document.querySelector('.ride-request'))) button.setAttribute('aria-haspopup','dialog');
   button.onclick=()=>showPortal(button);
 });
 $('#close').onclick=()=>modal.close();
