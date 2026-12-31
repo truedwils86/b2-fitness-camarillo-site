@@ -19,14 +19,15 @@
 <title>24-Hour Gym in Camarillo | Private, Open Holidays | B2 Fitness</title>
 <meta name="description" content="A private 24-hour gym in Camarillo, open to members every day of the year, holidays included. Machines, free weights and functional training gear. $54.99 month to month.">
 <link rel="icon" href="/img/logo.png">
-<link rel="preload" as="image" href="/img/gym-turf-800.jpg" imagesrcset="/img/gym-turf-480.jpg 480w, /img/gym-turf-800.jpg 800w, /img/gym-turf-1080.jpg 1080w" imagesizes="(max-width:720px) 100vw, 52vw" fetchpriority="high">
+
 <link rel="stylesheet" href="/site.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=DM+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=DM+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"></noscript>
-</head>
-<body class="service service-24-hour-gym">
+
+<link rel="stylesheet" href="/v2.css"><link rel="stylesheet" href="/services.css"></head>
+<body class="v2 guide gym" data-page="24-hour-gym">
 <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="position:absolute;width:0;height:0">
 <symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-13 5h.3m3.7 0h.3m3.7 0h.3"/></symbol>
 <symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="4"/><path d="M4 21a8 7 0 0 1 16 0"/></symbol>
@@ -35,14 +36,11 @@
 <symbol id="lift" viewBox="0 0 28 28"><g transform="rotate(-38 14 14)"><rect x="3.5" y="7" width="4" height="14" rx="1"/><rect x="20.5" y="7" width="4" height="14" rx="1"/><path d="M8 13h12m-12 2h12M1 12v4m26-4v4"/></g></symbol>
 <symbol id="calm" viewBox="0 0 28 28"><path d="M14 24C3 24 2 14 2 10c7 1 12 5 12 14Zm0 0c11 0 12-10 12-14-7 1-12 5-12 14ZM8 12c1-4 4-7 6-9 2 2 5 5 6 9"/></symbol>
 <symbol id="sun" viewBox="0 0 28 28"><path d="M2 19h24M6 23h16m-15-4a7 7 0 0 1 14 0M14 4v4M4 8l3 3m17-3-3 3M1 14l2 1m24-1-2 1"/></symbol>
-</svg>
-<a href="#main" class="skip">Skip to content</a>
-<div class="pagehero photo" id="top">
-  <img class="scene" src="/img/gym-turf-800.jpg" srcset="/img/gym-turf-480.jpg 480w, /img/gym-turf-800.jpg 800w, /img/gym-turf-1080.jpg 1080w" sizes="(max-width:720px) 100vw, 52vw" width="1080" height="833" alt="The turf lane, battle ropes and mirrors on the B2 gym floor" fetchpriority="high">
-  <header class="wrap">
+</svg><a href="#main" class="skip">Skip to content</a>
+<div class="entrance" id="top"><header class="wrap">
     <a class="brand" href="/" aria-label="B2 Fitness Camarillo home"><img src="/img/logo.png" width="160" height="160" alt="B2 Fitness Camarillo"></a>
     <nav class="nav" id="nav" aria-label="Main navigation">
-      <a href="/#classes">Classes</a><a href="/#training">Training</a><a href="/#memberships">Memberships</a><a href="/#faq">FAQ</a><a href="#visit">Visit us</a>
+      <a href="/#tour">Explore</a><a href="/#classes">Classes</a><a href="/#training">Training</a><a href="/#memberships">Memberships</a><a href="/#faq">FAQ</a><a href="#visit">Visit us</a>
     </nav>
     <div class="tools">
       <a class="member" aria-label="Member login" href="https://b2fitnesscamarillo.gymmasteronline.com/portal/login" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#user"/></svg>Member login</a>
@@ -50,64 +48,48 @@
       <button class="menu" aria-controls="nav" aria-expanded="false" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20"/></svg></button>
     </div>
   </header>
-  <div class="headline wrap" id="main">
-    <div class="crumbs"><a href="/">B2 Fitness Camarillo</a> &nbsp;/&nbsp; 24-hour gym</div>
-    <div class="eyebrow">The gym floor</div>
-    <h1>A private 24-hour gym in Camarillo.</h1>
-    <p>5 am before work. 11 pm after the kids are down. Christmas morning, if that’s your thing. Members can come in any hour, every day of the year.</p>
-    <div class="actions"><button class="btn" data-gm="join">Join online · $54.99/month</button><button class="btn out" data-contact="free">Plan a free visit</button></div>
+    <div class="opening" id="main">
+      <div class="opener">
+        <div class="kicker">Private gym · Open every day</div>
+        <h1>24-hour gym <em>in Camarillo.</em></h1><p>Two rooms, about 4,000 square feet. Members can train any hour, every day of the year, including holidays.</p>
+        <div class="actions"><button class="btn" data-gm="join">Join online · $54.99/month</button><button class="btn out" data-contact="free">Plan a free visit</button></div>
+        <a class="cost" href="#rates">Compare gym plans &amp; passes <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+      </div>
+      <div class="scene-view"><div class="film">
+ <img src="/media/racks.jpg" alt="Aisle between the strength machines in the back room" fetchpriority="high">
+ <video muted playsinline preload="none" aria-hidden="true" data-file="/media/gym-tour.mp4"></video>
+ <div class="filmbar"><button type="button" class="film-toggle" aria-label="Play Both gym rooms" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4L20 12 7 20Z"/></svg></button><span>Both gym rooms</span><i><b></b></i><time></time></div></div></div>
+    </div>
+    <div class="locator"><div class="wrap">
+      <a href="#visit"><svg aria-hidden="true"><use href="#pin"/></svg>2121 Pickwick Dr, Camarillo</a>
+      <a href="/#tour">Explore the gym <span>→</span></a>
+      <a href="sms:+18052335608" data-direct="24-hour-gym">Text (805) 233-5608</a>
+    </div></div>
   </div>
-</div>
-<main>
-  <section class="wrap section prose split">
-    <div>
-      <div class="eyebrow">Hours</div>
-      <h2>Open on holidays, too.</h2>
-      <p>Members have access 24 hours a day, 365 days a year. That includes Thanksgiving, Christmas and New Year’s Day.</p>
-      <p>Like it quiet? Try late morning or early afternoon. Our busiest stretch is 4:30 to 6:30 pm, with morning rushes from 5 to 6 am and 8 to 10 am.</p>
-    </div>
-    <div>
-      <div class="eyebrow">What’s here</div>
-      <h2>Small gym. Plenty to use.</h2>
-      <p>You get 4,000 square feet with traditional machines, free weights, cardio equipment and gear for functional training.</p>
-      <p>We also have towels, free filtered water, and lockers if you bring a lock. Parking is free. There are no showers.</p>
-    </div>
-  </section>
-  <section class="band"><div class="wrap section prose">
-    <div class="eyebrow">What it costs</div>
-    <h2>Gym memberships.</h2>
-    <div class="facts">
-      <article class="fact"><h3>Month to month</h3><div class="price">$54.99 <small>/ month</small></div><p>No signup fee.</p></article>
-      <article class="fact"><h3>Annual contract</h3><div class="price">$44.99 <small>/ month</small></div><p>Plus a $25 signup fee.</p></article>
-      <article class="fact"><h3>Year paid up front</h3><div class="price">$519</div><p>One payment for the full year. No signup fee.</p></article>
-    </div>
-    <p>Military members get $10 off the gym membership price. Just visiting? Gym passes are $20 for one visit, $35 for a week or $45 for two weeks.</p>
-    <button class="btn dark" data-gm="join">Join month to month</button> <button class="textlink" data-gm="annual">Join for the year</button> <button class="textlink" data-gm="passes">Buy a pass</button> <a class="textlink" href="/#memberships">See plans with classes</a>
-  </div></section>
-  <section class="wrap section prose split">
-    <div>
-      <div class="eyebrow">Why private</div>
-      <h2>Room to breathe.</h2>
-      <p>B2 is a private gym run by a mother and daughter. It’s friendly and low-key, and people come here to get their workout in.</p>
-    </div>
-    <div>
-      <div class="eyebrow">Before you join</div>
-      <h2>Come see it first.</h2>
-      <p>Your first gym visit is free. Tours and in-person signups are by appointment, so tell us when you’d like to come.</p>
-      <p class="januaryonly"><strong>In January 2027:</strong> try the gym, cycling and studio classes free for seven full days. New and past members are welcome, and you can start any day in January. It simply ends after your seven days. <button class="textlink" data-contact="january">Request my free week</button></p>
-      <button class="btn dark" data-contact="free">Plan a free visit</button>
-    </div>
-  </section>
-  <section class="wrap section split faq">
-    <div><div class="eyebrow">Before you come in</div><h2>Good to know.</h2><button class="textlink" data-contact="question">Ask us a question</button></div>
-    <div>
-      <details open><summary>Is the gym open on holidays?</summary><p>Yes. Members can get in every day of the year, at any hour.</p></details>
+  <main><section class="wrap section floor">
+      <div class="kicker">The gym floor</div><h2>What’s in each room?</h2>
+      <div class="pair"><article>
+      <img src="/media/corner.jpg" alt="Front room with dumbbells and kettlebells along one side and benches in the center" loading="lazy">
+      <h3>Front room</h3><p>Start with the dumbbells, kettlebells and benches. The turf lane has a sled and battle ropes for functional training.</p></article>
+      <article><img src="/media/cardio.jpg" alt="Back room with cardio equipment by the B2 sign and racks across the aisle" loading="lazy">
+      <h3>Back room</h3><p>Head through to the squat racks and strength machines. You’ll find treadmills and other cardio equipment here, too.</p></article></div>
+    </section>
+    <section id="rates" class="band"><div class="wrap section">
+    <div class="kicker">What it costs</div><h2>Gym memberships.</h2>
+    <div class="rate-list"><article><h3>Month to month</h3><div class="price">$54.99 <small>/ month</small></div><p>No signup fee.</p><button class="btn" data-gm="join">Join month to month</button></article><article><h3>Annual contract</h3><div class="price">$44.99 <small>/ month</small></div><p>Plus a $25 signup fee.</p><button class="textlink" data-gm="annual">Join for the year</button></article><article><h3>Year paid up front</h3><div class="price">$519</div><p>One payment for the full year. No signup fee.</p><button class="textlink" data-gm="paidyear">Pay up front</button></article></div>
+    
+      <p class="note">Military members get $10 off the gym membership price. Just visiting? A gym pass is $20 for one visit, $35 for a week or $45 for two weeks.</p>
+      <div class="actions"><button class="textlink" data-gm="passes">Buy a pass</button><a class="textlink" href="/#memberships">See plans with classes</a></div></div></section>
+    <section class="wrap section pair"><div><div class="kicker">Plan a free visit</div><h2>When to come in.</h2>
+    <p>Our busiest stretch is 4:30 to 6:30 pm. Mornings pick up from 5 to 6 am and 8 to 10 am. For a quieter visit, try late morning or early afternoon.</p>
+    <div class="actions"><button class="btn" data-contact="free">Plan a free visit</button></div></div>
+    <div><div class="kicker">At the gym</div><h2>What to bring.</h2><p>Bring a lock for your locker and a water bottle to fill with filtered water. We have towels and a place to change in the bathroom. There are no showers.</p>
+    <p>Parking is free. Look for the entrance at 2121 Pickwick Drive. Tours and in-person signups are by appointment.</p></div></section>
+    <aside class="season januaryonly"><div class="wrap"><strong>In January 2027:</strong> try the gym, cycling and studio classes free for seven full days. Boot camp, small group training and the sauna aren’t included. New and past members are welcome, and you can start any day in January. It simply ends after your seven days. <button class="textlink" data-contact="january">Request my free week</button></div></aside><section class="wrap section split faq"><div><div class="kicker">Questions &amp; answers</div><h2>Member access.</h2>
+    <div class="actions"><button class="btn dark" data-contact="question">Ask us a question</button></div></div><div><details open><summary>Is the gym open on holidays?</summary><p>Yes. Members can get in every day of the year, at any hour.</p></details>
       <details><summary>How do members get in?</summary><p>With your phone, using the free GymMaster Member app. Contact us before your first visit and we’ll help you set it up.</p></details>
       <details><summary>Can I bring my own lock?</summary><p>Please do. We have lockers, but you’ll need your own lock.</p></details>
-      <details><summary>How do I cancel?</summary><p>We ask for 30 days’ notice. Send it to us from the communications button in your GymMaster account.</p></details>
-    </div>
-  </section>
-  <section class="visit" id="visit"><div class="wrap split">
+      <details><summary>How do I cancel?</summary><p>We ask for 30 days’ notice. Send it to us from the communications button in your GymMaster account.</p></details></div></section><section class="visit" id="visit"><div class="wrap split">
     <div><div class="eyebrow">Visit B2 Fitness Camarillo</div><h2>Come meet us.</h2><p>Make an appointment for a tour or try your first class free.</p>
       <div class="actions"><button class="btn" data-contact="visit">Plan a visit</button><a class="btn out" href="tel:+18052335608">Call (805) 233-5608</a></div>
     </div>
@@ -115,10 +97,9 @@
       <a class="textlink" href="https://www.google.com/maps/search/?api=1&amp;query=B2+Fitness+Camarillo+2121+Pickwick+Dr+Camarillo+CA+93010" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#pin"/></svg>Get directions</a>
       <p>Members have 24/7 access.<br>Tours and in-person signups are by appointment.</p>
     </address>
-  </div></section>
-</main>
-<footer><div class="wrap">
-  <nav class="pages" aria-label="More about B2"><a href="/">Home</a><a href="/spin-classes/">Spin classes</a><a href="/classes/">Studio classes</a><a href="/personal-training/">Personal training</a><a href="/24-hour-gym/">24-hour gym</a><a href="/senior-fitness/">55 and over</a><a href="/red-light-sauna/">Red light sauna</a></nav>
+  </div></section></main>
+  <footer><div class="wrap">
+  <nav class="pages" aria-label="More about B2"><a href="/">Home</a><a href="/spin-classes/">Spin classes</a><a href="/classes/">Studio classes</a><a href="/personal-training/">Personal training</a><a aria-current="page" href="/24-hour-gym/">24-hour gym</a><a href="/senior-fitness/">55 and over</a><a href="/red-light-sauna/">Red light sauna</a></nav>
   <div class="between">
   <div class="row"><img src="/img/logo.png" width="160" height="160" alt="" loading="lazy">Women-owned, veteran-owned &amp; family-run</div>
   <div class="row"><a href="tel:+18052335608">(805) 233-5608</a><a href="https://www.instagram.com/b2fitness.cam/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/b2fit.cam/" target="_blank" rel="noopener">Facebook</a><a href="/privacy/">Privacy</a><a href="#top">Back to top</a></div>
@@ -129,11 +110,9 @@
     <div class="panelhead between"><div><h2 id="dialogTitle"></h2><p id="dialogIntro"></p></div>
       <button class="round" id="close" aria-label="Close" autofocus><svg viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
     </div>
-    <iframe title="B2 Fitness Camarillo GymMaster" referrerpolicy="no-referrer"></iframe>
+    <div class="quick-contact"><a id="quickText" class="btn" href="sms:+18052335608">Text B2 instead</a><a href="tel:+18052335608">Call B2</a></div><iframe title="B2 Fitness Camarillo GymMaster" referrerpolicy="no-referrer"></iframe>
     <div class="paneltail between"><a class="textlink" id="external" target="_blank" rel="noopener">Open in GymMaster</a><a id="sms" href="sms:+18052335608">Text (805) 233-5608</a></div>
   </div>
 </dialog>
-<script src="/site.js"></script>
-<script src="/analytics.js"></script>
-</body>
-</html>
+  <div class="dock" hidden><button class="btn" data-contact="free">Free visit</button><a href="#rates">Plans</a><a data-direct="dock" href="sms:+18052335608">Text B2</a></div>
+  <script src="/site.js?v=20261231"></script><script src="/analytics.js"></script><script src="/services.js"></script></body></html>
