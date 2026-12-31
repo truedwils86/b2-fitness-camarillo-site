@@ -25,6 +25,7 @@
     const el = e.target.closest('a,button');
     if (!el) return;
     const { contact, gm } = el.dataset;
+    if(el.dataset.direct){send('text_tap',el.dataset.direct);return}
     if (contact || gm) {
       lastTopic = contact || gm;
       if (contact === 'january') send('free_week_tap', lastTopic);

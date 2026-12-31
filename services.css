@@ -1,0 +1,164 @@
+/* Loaded after the approved homepage styles on the seven linked pages only. */
+.guide .opening{display:grid;grid-template-columns:46% 54%;min-height:0}
+.guide .opener{width:auto;margin:0;padding:clamp(42px,4vw,84px) 3vw clamp(38px,3.7vw,80px) max(5.5vw,calc((100vw - 1330px)/2));pointer-events:auto;min-width:0}
+.guide .opener h1{font-size:min(5.2vw,86px);line-height:1.05;white-space:normal;text-wrap:balance;margin-block:22px}
+.guide .opener em{display:block}
+.guide .opener p{max-width:43ch;line-height:1.52}
+.guide .opener .actions{gap:10px}
+.guide .opener .btn{padding-inline:16px;text-align:center;text-wrap:balance}
+.guide .opener .cost{line-height:1.3}
+.scene-view{position:relative;align-self:stretch;border-left:5px solid #ab1532;min-width:0}
+.scene-view>img,.scene-view .film{position:absolute;inset:0;width:100%;height:100%;min-height:0;object-fit:cover}
+.scene-view .film:not(.enhanced) .filmbar{display:none}
+.scene-view .film.enhanced{cursor:pointer}
+.scene-view .filmbar{cursor:auto}
+.scene-view .film.stopped button{background:var(--red)}
+.scene-view .film-toggle{flex:none}
+.scene-view .filmbar span{line-height:1.25}
+.scene-view .film.failed span:before{content:"Retry · ";color:var(--gold)}
+.guide:is(.red-light-sauna,.classes,.gym) .opening{grid-template-columns:1fr min(50vw,690px);padding-right:max(0px,calc((100vw - 1460px)/2))}
+.guide:is(.red-light-sauna,.classes,.gym) .scene-view{align-self:center;aspect-ratio:1;box-sizing:content-box}
+.guide.red-light-sauna .scene-view{aspect-ratio:9/8}
+.red-light-sauna .film :is(img,video){width:50%;left:50%;object-fit:contain}
+.red-light-sauna .film .detail{left:0;width:calc(50% - 3px);object-fit:cover}
+.guide .section h2,.studio-strip h2,.ride-request h2{font-size:clamp(2.45rem,4vw,4.25rem);line-height:1.08;text-wrap:balance}
+.guide h2+.actions,.guide main .actions{gap:13px 26px;margin-top:24px}
+.guide .section .kicker,.ride-request .kicker{margin-bottom:16px}
+.guide .section p,.guide .section figcaption,.ride-request p{color:#47433f;text-wrap:pretty}
+.guide .section :is(h2,h3,p)+p,.ride-request p{margin-top:16px}
+.guide .section .textlink{width:fit-content}.guide .textlink:after{inset:0}
+.guide .section .btn{margin:0}
+.guide .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center;gap:clamp(32px,6vw,105px)}
+.guide .pair img{width:100%;display:block}
+.guide .section .pair,.guide .pair:not(:has(img)){align-items:start}
+.guide .section h3{letter-spacing:-.02em}
+.steps{list-style:none;counter-reset:step;margin:0;padding:0}
+h2+.steps{margin-top:28px}
+.steps li{counter-increment:step;display:grid;grid-template-columns:50px 1fr;gap:6px 16px;border-top:1px solid var(--line);padding:21px 0}
+.steps li:last-child{padding-bottom:0}
+.steps li::before{content:counter(step,decimal-leading-zero);grid-row:1/3;font:400 2.2rem/1 var(--display);color:var(--red)}
+.guide .steps li p{margin:0;grid-column:2}
+.guide .setup{grid-template-columns:4fr 5fr}
+.setup img{aspect-ratio:1;object-fit:cover}
+.setup figcaption{font-size:1rem;padding:14px 0;line-height:1.4}
+.ride-request{position:fixed;width:min(94vw,480px);background:var(--paper);padding:clamp(20px,5vw,36px)}
+.ride-request .round{position:absolute;right:12px;top:10px;background:none;border-color:var(--line)}
+.ride-request .round:hover{color:var(--red)}
+.ride-request h2{font-size:2.2rem;padding-top:10px}
+.ride-request .btn{width:100%;margin-top:22px;padding-inline:10px}
+.ride-request .textlink{display:flex;margin:12px auto}
+.call-ride{display:block;text-align:center;min-height:44px;padding:8px 0}
+.season{background:#92132b;color:white}
+.season .wrap{padding-block:26px}
+.season .textlink{color:white;margin-left:12px}
+.season strong{color:var(--gold)}
+.guide .rate-list{margin-top:34px;border-top:3px solid var(--red)}
+.rate-list article{display:grid;grid-template-columns:1.15fr 1fr 1.55fr 1.1fr;align-items:center;gap:16px 28px;padding:26px 0;border-bottom:1px solid #cbc5ba}
+.rate-list article:not(:has(button)){grid-template-columns:1.1fr .8fr 2fr}
+.rate-list .price{font-size:clamp(2.25rem,3.2vw,3.2rem);line-height:1.05;margin:0;justify-self:start}
+.rate-list small{display:block;margin-top:6px}
+.rate-list button{justify-self:end}
+.guide .rate-list article p{font-size:1.08rem;margin:0}
+.note{max-width:79ch;margin-top:26px}
+.studio-strip{background:#211f1e;color:white}
+.studio-strip .wrap{display:grid;grid-template-columns:clamp(165px,20vw,280px) 1fr auto;gap:4vw;align-items:center}
+.studio-strip img{width:100%;display:block}
+.studio-strip p{color:#eee8df;margin-top:12px;max-width:40ch}
+.studio-strip h2{font-size:clamp(2.1rem,3.2vw,3.5rem)}
+.floor .pair{margin-top:36px;gap:3vw}
+.floor img{aspect-ratio:16/9;object-fit:cover;object-position:50% 65%;margin-bottom:24px}
+.floor h3{font:400 clamp(2rem,2.5vw,2.8rem)/1.12 var(--display);text-transform:uppercase;color:var(--red)}
+.guide .result{font-size:1rem}
+.guide .trainers{margin:18px 0 34px}
+.guide .trainer{padding-block:26px}
+.guide .trainer p{margin-top:6px}
+.guide.senior-fitness main p,.guide.senior-fitness main .textlink{font-size:1.22rem;line-height:1.64}
+.guide.senior-fitness .trainer p{font-size:1.15rem!important}
+.guide.senior-fitness .btn{font-size:1.08rem}
+.guide.privacy main{max-width:730px}
+.privacy main .eyebrow{justify-content:flex-start}
+.privacy main h1{font-size:clamp(4rem,7vw,6.5rem)}
+.guide.privacy main h2{font-size:clamp(1.75rem,3.4vw,2.45rem);margin-top:44px}
+.privacy main a{color:var(--red);font-weight:700}
+.guide footer [aria-current]{color:var(--gold)}
+.guide .visit .eyebrow,.guide .faq .eyebrow{justify-content:flex-start}
+@media(min-width:1001px) and (max-width:1200px){
+ .guide .opener{padding-left:4vw;padding-right:2.5vw}
+ .guide .opener .btn{padding:12px 10px;font-size:.94rem}
+ .rate-list article{gap:18px}
+ .rate-list .btn{padding-inline:14px}
+}
+@media(max-width:1000px){
+ .guide .opening,.guide:is(.red-light-sauna,.classes,.gym) .opening{display:flex;flex-direction:column;align-items:stretch}
+ .guide .scene-view{order:-1;box-sizing:content-box;border-left:0;border-bottom:4px solid #b91a35;aspect-ratio:16/9;width:100%}
+ .guide .opener{width:89%;margin:auto;padding:28px 0 22px}
+ .guide .opener h1{font-size:clamp(2.5rem,8vw,4.5rem);margin-block:16px}
+ .guide .opener p{max-width:56ch}
+ .rate-list article,.rate-list article:not(:has(button)){grid-template-columns:minmax(0,1fr) auto;gap:12px 20px}
+ .rate-list .price{justify-self:end;text-align:right}
+ .rate-list article:not(:has(button)) p{grid-column:1/-1}
+ .studio-strip .wrap{grid-template-columns:1fr 2fr;gap:14px 4vw;padding-block:30px}
+ .studio-strip img{grid-row:1/3}
+ .studio-strip .btn{justify-self:start}
+}
+@media(min-width:721px) and (max-width:1000px){
+ .guide:is(.red-light-sauna,.classes,.gym) .opening{display:grid;grid-template-columns:1fr 48%}
+ .guide:is(.red-light-sauna,.classes,.gym) .scene-view{order:1;width:auto;border:0;border-left:4px solid #b91a35}
+ .guide:is(.red-light-sauna,.classes,.gym) .opener{width:auto;padding:34px 3vw 28px 5.5vw}
+ .guide:is(.red-light-sauna,.classes,.gym) h1{font-size:5.5vw}
+ .guide .opener .btn{padding:12px 10px;font-size:.95rem}
+ .guide .opener .actions{gap:7px}
+ .guide .filmbar{gap:8px;font-size:.72rem}
+ .guide .setup{grid-template-columns:1fr 1.3fr;gap:30px}
+}
+@media(max-width:720px){
+ .guide .opener h1{font-size:clamp(2.12rem,10.2vw,4.5rem)}
+ .guide .opener .actions{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px}
+ .guide .opener .btn{flex:1 1 120px;padding:12px 6px;min-height:52px}
+ .guide .opener .cost{font-size:.94rem}
+ .guide .opener .kicker{font-size:.72rem;letter-spacing:.055em}
+ .guide .scene-view .filmbar{bottom:12px}
+ .guide .pair,.guide .setup{grid-template-columns:1fr;gap:32px}
+ .guide .section{padding-block:48px}
+ .guide .section h2{font-size:clamp(2.1rem,8.8vw,3.3rem)}
+ .guide .section .kicker{margin-bottom:12px}
+ .guide .section p{font-size:1.08rem}
+ .guide .section .actions{gap:12px 22px}
+ .guide .section h3{font-size:1.32rem}
+ .guide .floor h3{font-size:1.94rem}
+ .steps li{grid-template-columns:38px 1fr;gap:8px 12px}
+ .steps li::before{font-size:1.85rem}
+ .shoe-crop{aspect-ratio:1.25;overflow:hidden}.guide .setup .shoe-crop img{width:165%;transform:translate(-21%,-48%)}
+ .setup figcaption{padding-bottom:0}
+ .season .textlink{display:flex;margin:8px 0 0}
+ .rate-list article{gap:14px}
+ .rate-list article p,.rate-list article button{grid-column:1/-1;justify-self:start}
+ .rate-list .price{font-size:2.15rem}
+ .rate-list .textlink{min-height:42px}
+ .rate-list button.btn{width:100%}
+ .studio-strip .wrap{display:flex;align-items:start;flex-direction:column;gap:22px;padding:0 0 36px}
+ .studio-strip img{aspect-ratio:1.9;object-fit:cover;object-position:50% 44%}
+ .guide .trainer{padding:20px 0}
+ .guide .trainer .initials{width:48px;height:48px}
+ .guide .filters button{font-size:.94rem;padding-inline:12px}
+ .guide .dock>*{padding:6px 3px;line-height:1.22}
+ .guide .dock button{flex:1.6}
+ .guide .dock>*:first-child{flex:2;background:var(--bright);border-radius:0}
+ .guide .dock>*:nth-child(2){background:none}
+ .guide .dock>*:last-child{border-left:1px solid #fff3}
+ .guide.privacy footer{padding-bottom:25px}
+}
+@media(max-width:720px) and (max-height:740px){
+ .guide.classes .scene-view{aspect-ratio:1.45}
+ .guide .opener{padding-block:22px 14px}
+}
+@media(max-width:380px){
+ .guide .opener .actions:has([href^="tel:"]){display:grid;grid-template-columns:1fr}
+}
+@media(max-width:365px){
+ .guide .opener .btn{font-size:.92rem}
+ .guide .opener .kicker{font-size:.67rem}
+ .scene-view .filmbar{gap:8px;font-size:.68rem}
+ .guide .dock>*{font-size:.9rem}
+}
+@media(prefers-reduced-motion:reduce){.guide .scene-view video{transition:none}}
