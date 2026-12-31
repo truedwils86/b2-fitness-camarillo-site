@@ -24,8 +24,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=DM+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=DM+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"></noscript>
-</head>
-<body class="service service-classes">
+
+<link rel="stylesheet" href="/v2.css"><link rel="stylesheet" href="/services.css"></head>
+<body class="v2 guide classes" data-page="classes">
 <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="position:absolute;width:0;height:0">
 <symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-13 5h.3m3.7 0h.3m3.7 0h.3"/></symbol>
 <symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="4"/><path d="M4 21a8 7 0 0 1 16 0"/></symbol>
@@ -34,14 +35,11 @@
 <symbol id="lift" viewBox="0 0 28 28"><g transform="rotate(-38 14 14)"><rect x="3.5" y="7" width="4" height="14" rx="1"/><rect x="20.5" y="7" width="4" height="14" rx="1"/><path d="M8 13h12m-12 2h12M1 12v4m26-4v4"/></g></symbol>
 <symbol id="calm" viewBox="0 0 28 28"><path d="M14 24C3 24 2 14 2 10c7 1 12 5 12 14Zm0 0c11 0 12-10 12-14-7 1-12 5-12 14ZM8 12c1-4 4-7 6-9 2 2 5 5 6 9"/></symbol>
 <symbol id="sun" viewBox="0 0 28 28"><path d="M2 19h24M6 23h16m-15-4a7 7 0 0 1 14 0M14 4v4M4 8l3 3m17-3-3 3M1 14l2 1m24-1-2 1"/></symbol>
-</svg>
-<a href="#main" class="skip">Skip to content</a>
-<div class="pagehero" id="top">
-  
-  <header class="wrap">
+</svg><a href="#main" class="skip">Skip to content</a>
+<div class="entrance" id="top"><header class="wrap">
     <a class="brand" href="/" aria-label="B2 Fitness Camarillo home"><img src="/img/logo.png" width="160" height="160" alt="B2 Fitness Camarillo"></a>
     <nav class="nav" id="nav" aria-label="Main navigation">
-      <a href="/#classes">Classes</a><a href="/#training">Training</a><a href="/#memberships">Memberships</a><a href="/#faq">FAQ</a><a href="#visit">Visit us</a>
+      <a href="/#tour">Explore</a><a href="/#classes">Classes</a><a href="/#training">Training</a><a href="/#memberships">Memberships</a><a href="/#faq">FAQ</a><a href="#visit">Visit us</a>
     </nav>
     <div class="tools">
       <a class="member" aria-label="Member login" href="https://b2fitnesscamarillo.gymmasteronline.com/portal/login" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#user"/></svg>Member login</a>
@@ -49,57 +47,50 @@
       <button class="menu" aria-controls="nav" aria-expanded="false" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20"/></svg></button>
     </div>
   </header>
-  <div class="headline wrap" id="main">
-    <div class="crumbs"><a href="/">B2 Fitness Camarillo</a> &nbsp;/&nbsp; Studio classes</div>
-    <div class="eyebrow">Studio classes</div>
-    <h1>Workout classes in Camarillo.</h1>
-    <p>Mat Pilates, yoga, barre, TRX and stretch, all under one roof. Come for a hard workout or a gentle one. Your first class is free.</p>
-    <div class="actions"><button class="btn" data-contact="class">Try a free class</button><button class="btn out" data-gm="calendar"><svg aria-hidden="true"><use href="#calendar"/></svg>This week’s classes</button></div>
+    <div class="opening" id="main">
+      <div class="opener">
+        <div class="kicker">The studio · First class free</div>
+        <h1>Workout classes <em>in Camarillo.</em></h1><p>Try yoga, stretch or mat Pilates. For strength work, choose barre or TRX and weights.</p>
+        <div class="actions"><button class="btn" data-contact="class">Try a free class</button><button class="btn out" data-gm="calendar"><svg aria-hidden="true"><use href="#calendar"/></svg>View schedule</button></div>
+        <a class="cost" href="#formats">Compare the classes <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+      </div>
+      <div class="scene-view"><div class="film">
+ <img src="/media/barre.jpg" alt="Wood floor, barre and hanging TRX straps in the mirrored studio" fetchpriority="high">
+ <video muted playsinline preload="none" aria-hidden="true" data-file="/media/studio.mp4"></video>
+ <div class="filmbar"><button type="button" class="film-toggle" aria-label="Play Inside the studio" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4L20 12 7 20Z"/></svg></button><span>Inside the studio</span><i><b></b></i><time></time></div></div></div>
+    </div>
+    <div class="locator"><div class="wrap">
+      <a href="#visit"><svg aria-hidden="true"><use href="#pin"/></svg>2121 Pickwick Dr, Camarillo</a>
+      <a href="/#tour">Explore the gym <span>→</span></a>
+      <a href="sms:+18052335608" data-direct="classes">Text (805) 233-5608</a>
+    </div></div>
   </div>
-</div>
-<main>
-  <section class="wrap section prose split">
-    <div>
-      <div class="eyebrow">Core, balance and flexibility</div>
-      <h2>Mat Pilates, yoga and stretch.</h2>
-      <p><strong>Mat Pilates</strong> is core work on a mat, with no reformer machine. <strong>Yoga</strong> and <strong>stretch</strong> work on flexibility and balance.</p>
-      <p>These are good places to start if you’d like something gentler.</p>
-      <button class="textlink" data-contact="movement">Find a first class</button>
-    </div>
-    <div>
-      <div class="eyebrow">Strength</div>
-      <h2>TRX, weights and barre.</h2>
-      <p><strong>TRX and weights</strong> uses hanging straps and weights for a full guided workout. <strong>Barre</strong> uses small, controlled movements that you’ll feel the next day.</p>
-      <button class="textlink" data-contact="strength">Try a strength class</button>
-    </div>
-  </section>
-  <section class="band"><div class="wrap section prose">
-    <div class="eyebrow">What it costs</div>
-    <h2>Ways to take class.</h2>
-    <div class="facts">
-      <article class="fact"><h3>Single class</h3><div class="price">$20</div><p>One studio class. Your first one is free.</p></article>
-      <article class="fact"><h3>10-class bundle</h3><div class="price">$175</div><p>Use it for any studio or cycling class with room.</p></article>
-      <article class="fact"><h3>Studio + gym</h3><div class="price">$149.99 <small>/ month</small></div><p>Unlimited studio classes, plus the gym 24 hours a day.</p></article>
-    </div>
-    <p>Want to ride as well? B2 Premium is $199.99 a month for unlimited studio and cycling classes plus the gym. Boot camp is separate.</p>
-    <button class="btn dark" data-gm="studioplan">Join Studio + gym</button> <button class="textlink" data-gm="passes">Buy a class or bundle</button> <a class="textlink" href="/spin-classes/">Looking for spin classes?</a>
-  </div></section>
-  <section class="wrap section prose split">
-    <div>
-      <div class="eyebrow">5 to 6 am</div>
-      <h2>The Breakfast Club.</h2>
-      <p>Danny Chavez leads this early-morning women’s boot camp. You sign up for it separately from the class plans, so ask us which mornings have room and what it costs.</p>
-      <button class="textlink" data-contact="camp">Ask about boot camp</button>
-    </div>
-    <div>
-      <div class="eyebrow">Your first class</div>
-      <h2>The first one’s on us.</h2>
-      <p>Tell us which class you’d like and when you’re free, and we’ll help you pick a day. Bring a water bottle. We have towels.</p>
-      <p class="januaryonly"><strong>In January 2027:</strong> try the gym, cycling and studio classes free for seven full days. New and past members are welcome, and you can start any day in January. It simply ends after your seven days. <button class="textlink" data-contact="january">Request my free week</button></p>
-      <button class="btn dark" data-contact="class">Try a free class</button>
-    </div>
-  </section>
-  <section class="visit" id="visit"><div class="wrap split">
+  <main><section id="formats" class="wrap section pair formats">
+      <div><div class="kicker">On the mat</div><h2>Core, balance &amp; flexibility.</h2>
+        <p><strong>Mat Pilates</strong> focuses on your core. You’ll work on a mat without a reformer.</p>
+        <p><strong>Yoga and stretch</strong> are gentler options for working on balance and flexibility.</p>
+        <div class="actions"><button class="textlink" data-contact="movement">Help me choose a class</button></div>
+      </div>
+      <div><div class="kicker">At the mirror</div><h2>Strength &amp; control.</h2>
+        <p><strong>Barre</strong> uses the rail along the mirror for support while you practice small, controlled movements.</p>
+        <p><strong>TRX and weights</strong> combines exercises on the hanging straps with weight training.</p>
+        <div class="actions"><button class="textlink" data-contact="strength">Try a strength class</button></div>
+      </div>
+    </section>
+    <section class="studio-strip"><div class="wrap">
+      <img src="/media/studio.jpg" alt="Hand lettering above the studio mirror" loading="lazy">
+      <div><h2>Ready for class?</h2><p>Reserve a spot before you arrive. Bring a water bottle. We have towels.</p></div>
+      <button class="btn" data-gm="calendar">View class schedule</button></div></section>
+    <section id="rates" class="band"><div class="wrap section">
+    <div class="kicker">What it costs</div><h2>Ways to take class.</h2>
+    <div class="rate-list"><article><h3>Single class</h3><div class="price">$20</div><p>One studio class. Your first one is free.</p><button class="textlink" data-gm="passes">Buy a class</button></article><article><h3>10-class bundle</h3><div class="price">$175</div><p>Use it for any studio or cycling class with room.</p><button class="textlink" data-gm="passes">Buy a bundle</button></article><article><h3>Studio + gym</h3><div class="price">$149.99 <small>/ month</small></div><p>Unlimited studio classes, plus the gym 24 hours a day.</p><button class="btn" data-gm="studioplan">Join Studio + gym</button></article></div>
+    
+    <p class="note">Want to ride, too? B2 Premium includes unlimited studio and cycling classes plus the gym for $199.99 a month. Boot camp is separate.</p>
+    <div class="actions"><button class="textlink" data-gm="premium">Join B2 Premium</button><a class="textlink" href="/spin-classes/">Explore spin classes</a></div></div></section>
+    <section class="wrap section pair camp"><div><div class="kicker">5 to 6 am</div><h2>The Breakfast Club.</h2></div>
+    <div><p>Danny Chavez leads this early-morning women’s boot camp. Sign up separately from studio classes. Ask which mornings have room and what it costs.</p>
+    <div class="actions"><button class="btn dark" data-contact="camp">Ask about boot camp</button></div></div></section>
+    <aside class="season januaryonly"><div class="wrap"><strong>In January 2027:</strong> try the gym, cycling and studio classes free for seven full days. Boot camp, small group training and the sauna aren’t included. New and past members are welcome, and you can start any day in January. It simply ends after your seven days. <button class="textlink" data-contact="january">Request my free week</button></div></aside><section class="visit" id="visit"><div class="wrap split">
     <div><div class="eyebrow">Visit B2 Fitness Camarillo</div><h2>Come meet us.</h2><p>Make an appointment for a tour or try your first class free.</p>
       <div class="actions"><button class="btn" data-contact="visit">Plan a visit</button><a class="btn out" href="tel:+18052335608">Call (805) 233-5608</a></div>
     </div>
@@ -107,10 +98,9 @@
       <a class="textlink" href="https://www.google.com/maps/search/?api=1&amp;query=B2+Fitness+Camarillo+2121+Pickwick+Dr+Camarillo+CA+93010" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#pin"/></svg>Get directions</a>
       <p>Members have 24/7 access.<br>Tours and in-person signups are by appointment.</p>
     </address>
-  </div></section>
-</main>
-<footer><div class="wrap">
-  <nav class="pages" aria-label="More about B2"><a href="/">Home</a><a href="/spin-classes/">Spin classes</a><a href="/classes/">Studio classes</a><a href="/personal-training/">Personal training</a><a href="/24-hour-gym/">24-hour gym</a><a href="/senior-fitness/">55 and over</a><a href="/red-light-sauna/">Red light sauna</a></nav>
+  </div></section></main>
+  <footer><div class="wrap">
+  <nav class="pages" aria-label="More about B2"><a href="/">Home</a><a href="/spin-classes/">Spin classes</a><a aria-current="page" href="/classes/">Studio classes</a><a href="/personal-training/">Personal training</a><a href="/24-hour-gym/">24-hour gym</a><a href="/senior-fitness/">55 and over</a><a href="/red-light-sauna/">Red light sauna</a></nav>
   <div class="between">
   <div class="row"><img src="/img/logo.png" width="160" height="160" alt="" loading="lazy">Women-owned, veteran-owned &amp; family-run</div>
   <div class="row"><a href="tel:+18052335608">(805) 233-5608</a><a href="https://www.instagram.com/b2fitness.cam/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/b2fit.cam/" target="_blank" rel="noopener">Facebook</a><a href="/privacy/">Privacy</a><a href="#top">Back to top</a></div>
@@ -121,11 +111,9 @@
     <div class="panelhead between"><div><h2 id="dialogTitle"></h2><p id="dialogIntro"></p></div>
       <button class="round" id="close" aria-label="Close" autofocus><svg viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
     </div>
-    <iframe title="B2 Fitness Camarillo GymMaster" referrerpolicy="no-referrer"></iframe>
+    <div class="quick-contact"><a id="quickText" class="btn" href="sms:+18052335608">Text B2 instead</a><a href="tel:+18052335608">Call B2</a></div><iframe title="B2 Fitness Camarillo GymMaster" referrerpolicy="no-referrer"></iframe>
     <div class="paneltail between"><a class="textlink" id="external" target="_blank" rel="noopener">Open in GymMaster</a><a id="sms" href="sms:+18052335608">Text (805) 233-5608</a></div>
   </div>
 </dialog>
-<script src="/site.js"></script>
-<script src="/analytics.js"></script>
-</body>
-</html>
+  <div class="dock" hidden><button class="btn" data-contact="class">Free class</button><button class="" data-gm="calendar">Schedule</button><a data-direct="dock" href="sms:+18052335608">Text B2</a></div>
+  <script src="/site.js?v=20261231"></script><script src="/analytics.js"></script><script src="/services.js"></script></body></html>
